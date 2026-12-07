@@ -1,5 +1,5 @@
 # EX No.3.2. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
-## DATE:
+## DATE: 
 ## AIM:
 To create a 3D model from given orthographic projection.
 
@@ -10,41 +10,52 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
+1. Open Autodesk Fusion 360 software and select New Design. Click on the Create Sketch option and select the XY plane to start the 2D sketch
 
-![image](https://user-images.githubusercontent.com/113594316/198823371-bacc7928-28aa-45dd-a652-8833f95e3ea9.png)
+<img width="475" height="851" alt="Screenshot 2026-11-13 182359" src="https://github.com/user-attachments/assets/31bcb684-162a-470c-b0f5-122e1b185fe0" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+2. Draw the base outline of the component using the Line and Arc tools. Set the overall length of the component as 420 mm using the dimension tool. 
 
-![image](https://user-images.githubusercontent.com/113594316/198823384-c72c4c0f-9650-48db-b7da-697a0f22886b.png)
+3. Set the overall width of the component as 150 mm. Create the rounded ends on both sides of the base using the Arc tool and maintain the radius of R60 mm as shown in the drawing
 
-5.	Use inspect feature to measure the dimensions of sketch.
+<img width="202" height="251" alt="Screenshot 2026-10-23 235311" src="https://github.com/user-attachments/assets/9a38c770-32da-4c8e-b2b5-3bf2f611c564" />
 
-![image](https://user-images.githubusercontent.com/113594316/198823390-0832a221-257e-439f-99b4-1a8beca74b56.png)
+4. Draw two circular holes on the rounded ends and set their diameter as 40 mm. Maintain a distance of 300 mm between the two end-hole centres.
+ 
+ 5. Draw a small circular hole at the centre of the component and set its diameter as Ø20 mm.
+ 
+ 6. Ensure that the centre hole is positioned exactly at the middle of the component, with a distance of 150 mm from either end-hole centre. 
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+7. Finish the sketch and select the Extrude command to give thickness to the base.
+ 
+ 8. Set the base thickness as 30 mm and click OK.
+ 
+ 9. Select the front face of the component and create a new sketch to design the raised curve
 
-![image](https://user-images.githubusercontent.com/113594316/198823401-1b79c82e-7665-4874-8135-52cbce3bb50d.png)
+10. Draw the outer curved profile using the Arc tool and maintain the radius as R110 mm.
+ 
+11. Draw the rectangular opening at the bottom centre of the curved portion with a width of 120 mm. 
 
-7.	Use extrude option to convert 3D model from sketch
+12. Draw the rectangular opening at the bottom centre of the curved portion with a width of 120 mm
 
-![image](https://user-images.githubusercontent.com/113594316/198823408-d3d678f1-2247-41a2-abdd-b9a8918daef8.png)
+13. Use the dimension tool to maintain the required height of the central opening as 60 mm, according to the side view
 
+<img width="270" height="276" alt="Screenshot 2026-11-13 182833" src="https://github.com/user-attachments/assets/85924968-4176-4078-a42f-d3c7c4cf4b7d" />
 
-8.	After finishing the model convert to drawing sheet per  ISO standard.
+14. Complete the curved profile and use the Extrude command to create the raised portion with an overall width of 150 mm.
 
-![image](https://user-images.githubusercontent.com/113594316/198823415-9d0a9454-b197-44bf-b90f-179c75602500.png)
+15. Check the overall height of the component and maintain it as 110 mm. Use the Cut and Fillet tools, wherever required, to complete the holes, openings and edges according to the given orthographic views.
+ 
+16. Finally, check all the dimensions, inspect the 3D model from the front, top and side views, and save the completed design
 
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198823540-38a1b79a-1f68-4876-add9-adf59b98b386.png)
+## SKETCHES
 
-## OUTPUT:
+<img width="1221" height="815" alt="Screenshot 2026-11-13 191209" src="https://github.com/user-attachments/assets/fed895a4-cd3b-403d-bfda-3d61921c4052" />
+
+## OUTPUT
+
+<img width="931" height="648" alt="Screenshot 2026-11-13 191256" src="https://github.com/user-attachments/assets/2c9c086a-3a88-4c25-8410-a158f889bb5f" />
 
 ## RESULT:
-Thus, 3D model is created from orthographic projection.
-
-
+Thus, 3D model is created from orthographic projection
 
